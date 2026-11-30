@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}LOLgorithm{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', path='/css/style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">LOLgorithm<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="/">Dashboard</a>
+            <a href="#game">Daily Game</a>
+            <span class="username">{{ username }}</span>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <script src="{{ url_for('static', path='/js/script.js') }}"></script>
+
+</body>
+</html>

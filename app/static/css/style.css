@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131c;
+    color: #f5f5f5;
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #292d3a;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #c4c4d0;
+    text-decoration: none;
+}
+
+.username {
+    color: #a78bfa;
+}
+
+main {
+    width: 84%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.hero {
+    margin-bottom: 40px;
+}
+
+.eyebrow,
+.card-label {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero p:last-child {
+    color: #a5a7b5;
+    line-height: 1.7;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #191e2b;
+    border: 1px solid #303648;
+    border-radius: 14px;
+    padding: 28px;
+}
+
+.card h2 {
+    margin: 18px 0 12px;
+}
+
+.card p {
+    color: #a5a7b5;
+    line-height: 1.7;
+}
+
+.game-card {
+    grid-column: 1 / -1;
+}
+
+.coming-soon {
+    margin-top: 20px;
+    color: #a78bfa !important;
+    font-size: 13px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0 15px;
+    color: #b8bac6;
+}
+
+#guess-form {
+    display: flex;
+    gap: 12px;
+}
+
+#guess-input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    background: #10131c;
+    border: 1px solid #3a4052;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #8b5cf6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.game-message,
+.game-hint {
+    margin-top: 18px;
+    line-height: 1.6;
+}
+
+.game-message {
+    color: #f5f5f5;
+}
+
+.game-hint {
+    color: #a78bfa;
+}
+
+@media (max-width: 700px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-card {
+        grid-column: auto;
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    #guess-form {
+        flex-direction: column;
+    }
+}

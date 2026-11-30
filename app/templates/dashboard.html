@@ -1,0 +1,91 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard | LOLgorithm{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <p class="eyebrow">YOUR DAILY TECH BREAK</p>
+
+    <h1>Welcome to LOLgorithm.</h1>
+
+    <p>
+        A little technology, a little laughter,
+        and a daily challenge for your brain.
+    </p>
+</section>
+
+
+<section class="dashboard-grid">
+
+    <div class="card news-card">
+        <span class="card-label">TECH UPDATE</span>
+
+        <h2>Technology News</h2>
+
+        <p>
+            Stay updated with the latest developments
+            in programming, technology and AI.
+        </p>
+
+        <p class="coming-soon">News integration coming soon.</p>
+    </div>
+
+
+    <div class="card meme-card">
+        <span class="card-label">TAKE A BREAK</span>
+
+        <h2>Programming Memes</h2>
+
+        <p>
+            Because every developer deserves a laugh.
+        </p>
+
+        <p class="coming-soon">Meme integration coming soon.</p>
+    </div>
+
+
+    <div class="card game-card" id="game">
+
+        <span class="card-label">DAILY CHALLENGE</span>
+
+        <h2>Number Guessing Game</h2>
+
+        <p>
+            Guess the secret number between 1 and 100.
+        </p>
+
+        <div class="game-info">
+            <span>Attempts allowed: 5</span>
+            <span>Remaining: <strong id="remaining">5</strong></span>
+        </div>
+
+        <form id="guess-form">
+
+            <input
+                type="number"
+                id="guess-input"
+                min="1"
+                max="100"
+                placeholder="Enter your guess"
+                required
+            >
+
+            <button type="submit" id="guess-button">
+                Submit Guess
+            </button>
+
+        </form>
+
+        <div id="game-message" class="game-message">
+            Your challenge starts now!
+        </div>
+
+        <div id="game-hint" class="game-hint"></div>
+
+    </div>
+
+</section>
+
+{% endblock %}
